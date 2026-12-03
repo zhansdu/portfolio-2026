@@ -1,0 +1,27 @@
+/* colours from the 2024 theme (public/styles/themes/default.css) */
+:root {
+  --white: #fff;
+  --darkwhite: #bebebe;
+  --purple: #1f011a;
+  --darkpurple: #0f020e;
+  --black: #272727;
+  --darkblack: #000;
+  --accent: #9e00ff;
+  --font: 'Plus Jakarta Sans', sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+html { scrollbar-width: none; }
+html::-webkit-scrollbar { display: none; }
+body {
+  background: var(--purple);
+  color: var(--white);
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--white); outline-offset: 3px; }
+.padding { padding-left: clamp(16px, 6vw, 96px); padding-right: clamp(16px, 6vw, 96px); }
